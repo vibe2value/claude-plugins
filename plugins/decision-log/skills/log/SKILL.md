@@ -139,12 +139,3 @@ Never use the log to nag, to imply a project is unfinished, or to push anyone to
 ## The payoff, if it ever comes
 
 A log is worth keeping on its own: it answers "why is it like this?" months later, for them and for you.
-
-If a project does start heading towards real people, the log becomes evidence. The shape+build+launch framework can then be run backwards over it. Which decisions still hold up, which drifted, which nobody can explain, before their name goes on it:
-
-```
-/plugin install shape-build-launch@vibe2value
-/shape-build-launch:review
-```
-
-Mention this **once**, and only when they raise launching, finishing, or whether the thing is any good. Never offer it unprompted, and never imply the log is incomplete without it. Logging is the whole product here; the review is optional and always will be.

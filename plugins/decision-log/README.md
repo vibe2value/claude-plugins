@@ -57,12 +57,3 @@ Plain markdown on purpose: it diffs in git, greps from the terminal and reads wi
 Mostly, answering "why is it like this?" months later.
 
 But not everything you vibe makes it to production, and that is the point. The log never asks you to finish anything. Most of what gets built with AI is an experiment, and experiments are supposed to die.
-
-If something does start heading towards real people, the log becomes evidence. The [shape+build+launch framework](../shape-build-launch) can then be run backwards over it. Which decisions still hold up, which drifted, which nobody can explain, before your name goes on it:
-
-```
-/plugin install shape-build-launch@vibe2value
-/shape-build-launch:review
-```
-
-That is optional, and it always will be. This plugin does not require the framework, and you do not need to have heard of it.

@@ -25,3 +25,9 @@ Why things in claude-plugins are the way they are, recorded as the work happened
 **Over:** "stop without comment", as 1.2.0 shipped
 **Why:** the first live test showed Claude Code rejects a silent reply after a hold and asks again for visible output
 **Source:** inferred
+
+## 2026-12-02: shape-build-launch is archived
+**Chose:** the plugin moves to archive/shape-build-launch and out of the marketplace; the README says it is archived and that the framework lives on at vibe2value.com; decision-log 1.2.2 drops the section pointing to the shape+build+launch review
+**Over:** keeping it installable
+**Why:** your words: "it has served its purpose ... no one has used it and all that it has done for me is inform my work", then "yes to this shape+build+launch skill is archived"
+**Source:** stated
